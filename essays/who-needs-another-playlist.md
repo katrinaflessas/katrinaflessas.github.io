@@ -43,7 +43,7 @@ For my [design patterns essay](https://katrinaflessas.github.io/essays/bowz-bops
 
 ### 5. Final project
 
-After my professor questioned our idea, I asked, “can you give me some specific ideas on problems we can solve without having to coordinate with groups/events continuously?” I was already coordinating a development team. I had very little interest in accidentally becoming an events coordinator, too.
+After my professor questioned our idea, I asked, “can you give me some specific ideas on problems we can solve without having to coordinate with groups/events continuously?” I liked the idea of helping students meet through music. I was a little less excited about accidentally signing us up to maintain a campus events calendar.
 
 My next two questions were “so basically add a discover people site to it?” and “how would we connect the people together?” That second question finally got me somewhere. Imagine recognizing a song you love on the profile of someone in your major. Now you have something to talk about the next time you see them in class.
 
@@ -59,7 +59,7 @@ I asked, “how do i test them on an isolated neon branch?” I was nervous abou
 
 ### 7. Answering a question in class or in Discord
 
-When our team needed to know what was ready to merge, I used ChatGPT to help word Discord updates. At one point I asked, “do i need to change my discord message?” It helped me sound a little less like a project manager wondering where everybody went. The catch was timing. An approval or a new commit could make a beautifully worded update inaccurate before I sent it.
+My teammates and I used Discord to figure out which changes were ready to merge. I sometimes used ChatGPT to help word my replies. At one point I asked, “do i need to change my discord message?” It helped me trim down my messages. Apparently, I can turn a quick update into a technical essay, too. The catch was timing. An approval or a new commit could make a beautifully worded update inaccurate before I sent it.
 
 ### 8. Asking or answering a smart question
 
@@ -125,6 +125,6 @@ As AI tools get better at working across an entire repository, I’d like to see
 
 When we finished Bowz Bops, I told ChatGPT, “yay i just made my first app!! lol” A few messages later, I was joking about interviewing at Spotify.
 
-I’m still proud of that app. I’m also amused that the feature I’d show somebody first is a little button labeled *My major*. It took a professor questioning our entire premise, a team willing to rethink it, and several rounds of asking AI increasingly specific questions for me to appreciate that button.
+I’m still proud of that app. I’m also amused that the feature I’d show somebody first is a little button labeled *My major*. Our professor got us talking about why students would use Bowz Bops in the first place. I used AI to brainstorm ideas, but my favorite part was seeing what we came up with together.
 
 If I could give next semester’s students one piece of advice, I’d tell them to save the question they asked right before the code changed. By the end of the semester, the difference between “everything else was good?” and “also test mobile stuff” might tell them quite a bit about what they learned.
