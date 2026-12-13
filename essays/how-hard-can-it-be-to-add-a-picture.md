@@ -21,27 +21,27 @@ My first instinct is to point to the little gray square on the left.
 
 *The Create Playlist page from [Bowz Bops](https://bowz-bops.github.io/), the music-sharing app my team built for students at UH Mānoa. That’s the square.*
 
-By the end of ICS 314, I had a few more questions. Where does the picture go after I close the browser? Will it show up on my profile? What happens to the playlists people made before we gave them the option to add a cover? And, since I was also managing the project, who’s doing all of this and can we get it done before our presentation?
+By the end of ICS 314, I had a few more questions. Where does the picture go after I close the browser? Will it show up on my profile? What happens to the playlists people made before we gave them the option to add a cover? Could we get it all working before our presentation?
 
-I went into Software Engineering I expecting to spend a lot of time figuring out how to write code. I did. I was a little surprised by how much time I spent figuring out what everybody, myself included, meant by “done.”
+I went into Software Engineering I expecting to spend a lot of time figuring out how to write code. I did. I was a little surprised by how much time I spent figuring out what I actually meant when I said a feature was “done.”
 
-## I thought we already did that
+## Where would you look for it?
 
 **Agile project management** means breaking a project into small pieces, getting a working version in front of people early, and using what you learn to decide what to work on next. In class, we practiced **issue-driven project management**. An issue is a written record of a specific task or problem. We used GitHub to give each issue an owner, group related work into milestones, and connect the task to the code we changed.
 
-I liked being able to look at our project board and see who was working on what. I liked it considerably less when I had to figure out how to ask where everybody’s work was without sounding like I was asking where everybody’s work was.
+One of my favorite parts of working on Bowz Bops was seeing our pieces of the app come together. A teammate was working on playlist covers, and I’d spent enough time on profiles that I went straight to the profile page in my head.
 
-The playlist cover gave me a much better question to ask. While reviewing a teammate’s proposed changes, I wanted to know whether the cover would also show up in the list of playlists on the creator’s profile. Think about how you’d use the app. You might spend five minutes choosing a picture, see it once on the creation page, and then spend the rest of the semester looking for it on your profile.
+Would I see the cover there, too? Think about how you’d use the app. You might spend five minutes choosing a picture, see it once on the creation page, and then spend the rest of the semester looking for it on your profile.
 
 If I wrote that issue again, I’d put this right at the top.
 
 > Create a playlist with a cover, save it, leave the page, and open the creator’s profile. Can you pick out that playlist by its cover?
 
-That’s an **acceptance criterion**, a condition you can check to decide whether the work meets the requirement. Anyone on the team could try it. I wish I’d spent more time writing questions like that before we started coding. It’s a little late to find out two people pictured two different things when one of them is already asking you to approve the work.
+That’s an **acceptance criterion**, a condition you can check to decide whether the work meets the requirement. Any of us could try it, regardless of which part of the app we’d worked on. I wish I’d gotten into the habit of writing those questions down sooner. Apparently, even in my own head, “add a picture” and “be able to find my playlist by its picture” were two different requests.
 
 ## How many databases do I have to worry about?
 
-I also asked for a database migration for the playlist cover. A **migration** is a recorded change to the structure of a database. In our case, we needed a place in each playlist record for the cover image. Adding that field to the file describing our database was one step. The database our app actually connected to needed the change, too.
+We also needed a database migration for the playlist cover. A **migration** is a recorded change to the structure of a database. In our case, we needed a place in each playlist record for the cover image. Adding that field to the file describing our database was one step. The database our app actually connected to needed the change, too.
 
 Keeping track of which versions of the code, database structure, and settings belong together is part of **configuration management**. The goal is to be able to recreate a working setup and explain what changed when it stops working.
 
@@ -71,4 +71,4 @@ And yes, I still think we should just let people add a picture.
 
 **AI use statement**
 
-I used ChatGPT to draft this essay based on my experiences managing and developing Bowz Bops. It also helped me connect what I learned in ICS 314 to my interest in digital forensics through the hypothetical timestamp example.
+I used ChatGPT to draft this essay based on my experience building Bowz Bops with my teammates. It also helped me connect what I learned in ICS 314 to my interest in digital forensics through the hypothetical timestamp example.
