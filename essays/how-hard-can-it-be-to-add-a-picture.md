@@ -67,3 +67,8 @@ That’s the part of this class I expect to carry into my career. A project boar
 
 And yes, I still think we should just let people add a picture.
 
+---
+
+**AI use statement**
+
+I used ChatGPT to draft this essay based on my experiences managing and developing Bowz Bops. It also helped me connect what I learned in ICS 314 to my interest in digital forensics through the hypothetical timestamp example.
