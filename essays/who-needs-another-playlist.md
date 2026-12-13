@@ -75,7 +75,7 @@ While working with ChatGPT on my design patterns essay, I needed to explain how 
 
 ### 11. Writing code
 
-I asked, “can you do #86, #69, #71, and #72 for me?” and ended the request with “don't merge though”. I used AI to implement features, including work on Spotify embeds and the full-page profile editor. I wanted the team to see working changes before we gathered feedback. I saved time writing code and promptly spent some of it trying to figure out how to preview several changes together. Next time I’d ask for a smaller batch so I could trace a problem back to one change more easily.
+Apparently, I have strong opinions about how much of a song title someone should have to type after they’ve already pasted a Spotify link. My answer is none. I wanted Bowz Bops to fill in the title and artist automatically. I also used ChatGPT to write code for the Spotify embeds and the full-page profile editor. When I asked for several changes at once, I added “don't merge though” because I wanted to try them in a preview first. That saved me time getting the features ready for feedback, but it made troubleshooting more complicated. My follow-up question was “ok thats good now how do i preview and test it?” Next time I’d take one feature at a time and figure out how I’m going to test it before asking for code.
 
 ### 12. Documenting code
 
