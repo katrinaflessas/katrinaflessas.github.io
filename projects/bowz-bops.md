@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: projects/bowz-bops.webp?v=2
+image: projects/bowz-bops.webp?v=3
 title: "Bowz Bops"
 date: 2026-12-13
 published: true
@@ -19,9 +19,9 @@ What three songs would you put on your profile if you knew your classmates were 
 
 Bowz Bops is a music-sharing app I built with Kenneth Hironaka, Timothy Lovejoy, and Mona Mutzenberg for Software Engineering I at the University of Hawaiʻi at Mānoa. Students can share playlists, feature their picks in **My Life in 3 Songs**, and search for classmates by major, artist, or song.
 
-<img src="{{ site.baseurl }}/projects/bowz-bops.webp?v=2" class="img-fluid rounded border" width="1280" height="900" style="height:auto" alt="Bowz Bops My Profile and Playlists page showing a demo profile, music preferences, and personal playlist library">
+<img src="{{ site.baseurl }}/projects/bowz-bops.webp?v=3" class="img-fluid rounded border" width="1348" height="2211" style="display:block;width:100%;max-width:760px;height:auto;margin:auto" alt="My @katindahat profile on Bowz Bops with my photo, three song stories, and Acoustic covers playlist">
 
-*My Profile & Playlists with demo data. I worked on the profile editor and connected each student’s library to their account.*
+*My Bowz Bops profile, @katindahat. I built the profile editor and helped students tell their stories through My Life in 3 Songs.*
 
 ## My contributions
 
